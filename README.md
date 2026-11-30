@@ -13,7 +13,7 @@ Compose declarative logical data models from independent package fragments and u
 
 ## Why use it
 
-DEM compiles Format 2 schemas, resolves dependencies and identifies the resulting model. It provides shared repository semantics for Node.js and browsers.
+DEM compiles Format 2 schemas, resolves dependencies and identifies the resulting model. Shared repository semantics let application features use the same logical model in Node.js and browsers.
 
 ## Getting started
 

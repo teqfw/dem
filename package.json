@@ -3,12 +3,13 @@
   "version": "2.2.2",
   "description": "Compile declarative logical data models and use portable entity repositories in TeqFW applications.",
   "keywords": [
+    "teqfw",
+    "tequila-framework",
+    "modular-applications",
+    "agent-skills",
     "data-model",
     "dem",
-    "esm",
-    "agent skill",
-    "teqfw",
-    "tequila framework"
+    "esm"
   ],
   "homepage": "https://github.com/teqfw/dem#readme",
   "bugs": {
