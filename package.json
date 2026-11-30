@@ -1,11 +1,12 @@
 {
   "name": "@teqfw/dem",
   "version": "2.2.1",
-  "description": "Domain Entity Model: logical schema compilation and portable entity repository contracts for TeqFW applications.",
+  "description": "Compile declarative logical data models and use portable entity repositories in TeqFW applications.",
   "keywords": [
     "data-model",
     "dem",
     "esm",
+    "agent skill",
     "teqfw",
     "tequila framework"
   ],
