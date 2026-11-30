@@ -48,9 +48,9 @@ or specialized operations on that type.
 Evaluate changes against DEM's purpose and established TeqFW conventions first.
 Use the `teqfw-platform` skill when available for platform reasoning, then verify
 mechanisms in version-matched package contracts. The public
-[DI contract](https://github.com/teqfw/di/blob/main/README.md) describes explicit
+DI package skill describes explicit
 dependencies, late binding and host Composition Root policy; the
-[CLI contract](https://github.com/teqfw/cli/blob/main/README.md) describes the optional
+CLI package skill describes the optional
 Node.js host. Neither makes CLI or other host infrastructure part of the portable
 compiler.
 

@@ -251,7 +251,7 @@ compiler input. These are example components, not a new repository API.
 
 The published Workflow and Schema provide an unchanged-consumer example. They are
 not a cross-store test harness. Package integration and browser tests exercise the
-adapter contracts documented by each package; see the adapter READMEs for current
+adapter contracts documented by each package; see the version-matched adapter skills for current
 storage setup and verification commands.
 
 ## Core scope and host-approved deviations
