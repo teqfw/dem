@@ -1,6 +1,6 @@
 {
   "name": "@teqfw/dem",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "description": "Compile declarative logical data models and use portable entity repositories in TeqFW applications.",
   "keywords": [
     "data-model",
